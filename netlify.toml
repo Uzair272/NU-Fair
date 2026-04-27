@@ -2,3 +2,6 @@
   base = "portal-app"
   publish = "build"
   command = "npm run build"
+
+[build.environment]
+  CI = "false"
